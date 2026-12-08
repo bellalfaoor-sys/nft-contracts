@@ -1,4 +1,4 @@
-import {Cell} from "ton";
+BİLAL FAURimport {Cell} from "ton";
 import {combineFunc} from "../../utils/combineFunc";
 
 export const NftFixPriceSaleSourceV2 = combineFunc(__dirname, [
